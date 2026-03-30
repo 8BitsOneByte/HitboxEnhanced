@@ -1,0 +1,2 @@
+/effect give @e[type=minecraft:iron_golem] minecraft:glowing
+/time set day

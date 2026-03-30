@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "hitboxenhanced",
+  "version": "${version}",
+  "name": "HitboxEnhanced",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/hitboxenhanced/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.exmple.hitboxenhanced.client.HitboxenhancedDataGenerator"
+    ],
+    "client": [
+      "org.exmple.hitboxenhanced.client.HitboxenhancedClient"
+    ],
+    "main": [
+      "org.exmple.hitboxenhanced.Hitboxenhanced"
+    ]
+  },
+  "mixins": [
+    "hitboxenhanced.mixins.json",
+    {
+      "config": "hitboxenhanced.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

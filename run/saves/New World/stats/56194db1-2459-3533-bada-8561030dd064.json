@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1057,
+      "minecraft:time_since_rest": 1031,
+      "minecraft:walk_one_cm": 1624,
+      "minecraft:total_world_time": 1056,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 18900,
+      "minecraft:sneak_time": 24,
+      "minecraft:play_time": 1031,
+      "minecraft:damage_dealt": 60,
+      "minecraft:jump": 4,
+      "minecraft:time_since_death": 1031
+    },
+    "minecraft:used": {
+      "minecraft:splash_potion": 4,
+      "minecraft:bow": 1
+    }
+  },
+  "DataVersion": 4671
+}

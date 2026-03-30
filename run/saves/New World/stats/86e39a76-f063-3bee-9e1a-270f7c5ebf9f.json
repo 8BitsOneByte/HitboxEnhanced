@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:iron_golem_spawn_egg": 3,
+      "minecraft:splash_potion": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1777,
+      "minecraft:walk_one_cm": 579,
+      "minecraft:leave_game": 1,
+      "minecraft:walk_under_water_one_cm": 1169,
+      "minecraft:play_time": 1777,
+      "minecraft:damage_dealt": 292,
+      "minecraft:jump": 23,
+      "minecraft:time_since_death": 1777,
+      "minecraft:sprint_one_cm": 2134,
+      "minecraft:total_world_time": 1789,
+      "minecraft:fly_one_cm": 32240,
+      "minecraft:walk_on_water_one_cm": 299,
+      "minecraft:crouch_one_cm": 327,
+      "minecraft:sneak_time": 63
+    }
+  },
+  "DataVersion": 4671
+}

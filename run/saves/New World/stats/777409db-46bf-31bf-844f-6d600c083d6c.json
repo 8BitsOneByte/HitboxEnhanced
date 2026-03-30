@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 964,
+      "minecraft:time_since_rest": 673,
+      "minecraft:walk_one_cm": 851,
+      "minecraft:total_world_time": 3143,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 8834,
+      "minecraft:play_time": 673,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 673
+    },
+    "minecraft:used": {
+      "minecraft:iron_golem_spawn_egg": 1,
+      "minecraft:splash_potion": 7
+    }
+  },
+  "DataVersion": 4671
+}

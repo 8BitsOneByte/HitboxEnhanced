@@ -1,0 +1,18 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:splash_potion": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 700,
+      "minecraft:time_since_rest": 143,
+      "minecraft:walk_one_cm": 44,
+      "minecraft:total_world_time": 143,
+      "minecraft:fly_one_cm": 1781,
+      "minecraft:play_time": 143,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 143
+    }
+  },
+  "DataVersion": 4671
+}

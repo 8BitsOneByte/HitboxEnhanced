@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:splash_potion": 23
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1793,
+      "minecraft:time_since_rest": 1798,
+      "minecraft:walk_one_cm": 631,
+      "minecraft:total_world_time": 2635,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 31127,
+      "minecraft:play_time": 1798,
+      "minecraft:damage_dealt": 50,
+      "minecraft:jump": 25,
+      "minecraft:time_since_death": 1798
+    },
+    "minecraft:picked_up": {
+      "minecraft:brown_egg": 2
+    }
+  },
+  "DataVersion": 4671
+}
